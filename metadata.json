@@ -1,0 +1,6 @@
+{
+  "name": "UNKNOWN AI",
+  "description": "Futuristic dark bilingual Hindi and English AI assistant with voice input, conversation history, and modular architecture.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
